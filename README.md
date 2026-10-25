@@ -55,11 +55,6 @@ Bi-temporal remote sensing change detection (CD) aims to identify surface altera
 
 ---
 
-## Architecture
-
-<p align="center">
-  <img src="assets/figures/DISCERN_architecture.svg" width="95%" alt="DISCERN Detailed Architecture" />
-</p>
 
 ### Pipeline Breakdown
 - **Siamese Hierarchical Encoder**: Accepts pre-change ($T_1$) and post-change ($T_2$) images and extracts 4-stage feature maps ($1/4, 1/8, 1/16, 1/32$) using an efficient Mix Transformer backbone (`MiT-B1`).
