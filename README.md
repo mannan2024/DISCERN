@@ -31,7 +31,7 @@ Bi-temporal remote sensing change detection (CD) aims to identify surface altera
 **DISCERN** (*Disentangled Siamese Cross-Scale Representation Network*) introduces an end-to-end framework that explicitly disentangles semantic land-cover features from temporal nuisance variations across multi-scale hierarchical representations. Coupled with learned cross-temporal local alignment and boundary-regularized multi-scale decoding, DISCERN delivers robust, high-fidelity change maps on complex remote sensing benchmarks.
 
 <p align="center">
-  <img src="assets/figures/overall_workflow.svg" width="95%" alt="DISCERN Workflow Overview" />
+  <img src="assets/figures/workflow.png" />
 </p>
 
 ---
@@ -39,12 +39,18 @@ Bi-temporal remote sensing change detection (CD) aims to identify surface altera
 ## Key Contributions
 
 1. **Temporal Feature Disentanglement (TFD)**: A multi-scale disentangler that decomposes hierarchical encoder features into semantic *content* codes (capturing invariant land-cover structures) and temporal *nuisance* codes (capturing ephemeral illumination and seasonal variations), enforced through an augmented-view invariance constraint and feature reconstruction.
-2. **Cross-Temporal Local Alignment (CTLA)**: A lightweight spatial alignment module operating on high-level semantic representations that predicts continuous 2D displacement fields to compensate for residual sub-pixel co-registration errors.
-3. **Multi-Scale Change Embedding & Dual-Head MLP Decoder**: A multi-scale fusion mechanism that integrates bi-temporal content features with explicit difference representations, followed by unified decoding into dual heads: a binary change detection head and a morphological boundary regularization head.
-4. **Principled Multi-Task Optimization**: Simultaneous training across segmentation (Dice + Focal), boundary binary cross-entropy, photometric invariance, code reconstruction, statistical decorrelation, and flow smoothness.
+2. 
+<p align="center">
+  <img src="assets/figures/TFD.png" />
+</p>
+
+   
+3. **Cross-Temporal Local Alignment (CTLA)**: A lightweight spatial alignment module operating on high-level semantic representations that predicts continuous 2D displacement fields to compensate for residual sub-pixel co-registration errors.
+4. **Multi-Scale Change Embedding & Dual-Head MLP Decoder**: A multi-scale fusion mechanism that integrates bi-temporal content features with explicit difference representations, followed by unified decoding into dual heads: a binary change detection head and a morphological boundary regularization head.
+5. **Principled Multi-Task Optimization**: Simultaneous training across segmentation (Dice + Focal), boundary binary cross-entropy, photometric invariance, code reconstruction, statistical decorrelation, and flow smoothness.
 
 <p align="center">
-  <img src="assets/figures/DISCERN_core_novelty.svg" width="95%" alt="DISCERN Core Novelty" />
+  <img src="assets/figures/contribution.png" />
 </p>
 
 ---
