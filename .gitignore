@@ -1,0 +1,51 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Checkpoints and large model weights
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+
+# Experiments, logs, and cache
+experiments/
+data_cache/
+eval_results/
+predictions/
+results/
+tb/
+runs/
+*.log
+
+# Large Dataset directories (keep clean for Git)
+data/
+datasets/*/splited_images/
+datasets/*/change_label/
+datasets/*/1. The two-period image data/
+
+# IDE & OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/

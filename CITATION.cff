@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use DISCERN in your research, please cite it using the following metadata."
+title: "DISCERN: Disentangled Siamese Cross-Scale Representation Network for Bi-Temporal Remote Sensing Change Detection"
+authors:
+  - family-names: "Karim"
+    given-names: "Mannan"
+version: 1.0.0
+date-released: 2026-10-24
+url: "https://github.com/placeholder/DISCERN"
+keywords:
+  - "remote sensing"
+  - "change detection"
+  - "earth observation"
+  - "feature disentanglement"
+  - "deep learning"
+  - "siamese networks"
