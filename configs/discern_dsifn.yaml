@@ -1,0 +1,11 @@
+# DISCERN configuration for DSIFN-CD
+# Note: Invariance weight is elevated to 1.0 to regularize against strong radiometric & phenological shifts.
+_base_: _base_.yaml
+
+run:
+  dataset: dsifn
+  seed: 42
+
+loss:
+  weights:
+    inv: 1.0

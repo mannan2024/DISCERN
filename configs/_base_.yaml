@@ -1,0 +1,68 @@
+# ==============================================================================
+# DISCERN Canonical Configuration Reference
+# ==============================================================================
+
+run:
+  family: full
+  variant: discern
+  dataset: levir
+  seed: 42
+
+data:
+  root: "./data"              # Override via CLI --data-root or env DISCERN_DATA_ROOT
+  cache: "./data_cache"
+  tile: 256
+  eval_stride: 256
+  crop_jitter: false
+
+model:
+  backbone: mit_b1            # Hierarchical MiT-B1 via smp; fallback to resnet34 via timm
+  out_indices: [0, 1, 2, 3]   # 4 multi-scale stages (/4, /8, /16, /32)
+  content_ratio: 0.75         # Content code width ratio (remainder assigned to nuisance)
+  embed_dim: 128              # Fusion embedding channel width
+  dec_dim: 128                # MLP decoder hidden representation width
+  use_tfd: true               # Temporal Feature Disentangler
+  use_invariance: true        # Augmented-view photometric invariance loss
+  use_boundary: true          # Edge/boundary regularization head & loss
+  use_align: true             # Cross-Temporal Local Alignment (CTLA)
+  align_scales: [2, 3]        # Feature pyramid stages where CTLA is applied
+  max_off: 3.0                # Maximum registration pixel offset
+  pretrained: true
+
+loss:
+  weights:
+    bnd: 0.5                  # Boundary BCE loss weight
+    inv: 0.5                  # Photometric invariance loss weight (1.0 for DSIFN)
+    rec: 0.1                  # Feature reconstruction loss weight
+    dec: 0.01                 # Content-nuisance statistical decorrelation weight
+    flow: 0.1                 # Alignment flow smoothness / magnitude weight
+  focal:
+    alpha: 0.25
+    gamma: 2.0
+  dice_eps: 1.0
+
+optim:
+  name: adamw
+  lr: 1.0e-4
+  weight_decay: 1.0e-2
+  batch: 8
+  grad_accum: 1
+  epochs: 100
+  warmup_epochs: 5
+  scheduler: cosine
+  amp: true
+
+runtime:
+  num_workers: 4
+  cudnn_benchmark: true
+  deterministic: false
+
+eval:
+  threshold: 0.5
+  prob_format: png_uint8
+  exclude_empty_gt_from_per_image: true
+
+ckpt:
+  last_every_epoch: true
+  save_epoch50: true
+  keep_epoch_every: 25

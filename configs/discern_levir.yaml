@@ -1,0 +1,10 @@
+# DISCERN configuration for LEVIR-CD
+_base_: _base_.yaml
+
+run:
+  dataset: levir
+  seed: 42
+
+loss:
+  weights:
+    inv: 0.5

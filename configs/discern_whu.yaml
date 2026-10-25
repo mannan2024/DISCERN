@@ -1,0 +1,10 @@
+# DISCERN configuration for WHU-CD
+_base_: _base_.yaml
+
+run:
+  dataset: whu
+  seed: 42
+
+loss:
+  weights:
+    inv: 0.5
