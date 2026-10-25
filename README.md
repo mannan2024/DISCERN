@@ -91,7 +91,8 @@ Evaluation is performed strictly on native full-resolution test scenes using sli
 ### Setup Environment
 ```bash
 # Clone the repository
-git clone https://github.com/placeholder/DISCERN.git
+git clone https://github.com/mannan2024/DISCERN.git
+https://github.com/mannan2024/DISCERN
 cd DISCERN
 
 # Create a virtual environment
