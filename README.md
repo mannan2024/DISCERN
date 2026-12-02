@@ -39,7 +39,7 @@ Bi-temporal remote sensing change detection (CD) aims to identify surface altera
 ## Key Contributions
 
 1. **Temporal Feature Disentanglement (TFD)**: A multi-scale disentangler that decomposes hierarchical encoder features into semantic *content* codes (capturing invariant land-cover structures) and temporal *nuisance* codes (capturing ephemeral illumination and seasonal variations), enforced through an augmented-view invariance constraint and feature reconstruction.
-2. 
+   
 <p align="center">
   <img src="assets/figures/TFD.png" />
 </p>
@@ -47,9 +47,8 @@ Bi-temporal remote sensing change detection (CD) aims to identify surface altera
    
 3. **Cross-Temporal Local Alignment (CTLA)**: A lightweight spatial alignment module operating on high-level semantic representations that predicts continuous 2D displacement fields to compensate for residual sub-pixel co-registration errors.
 
-
 <p align="center">
-  <img src=" assets/figures/CTLA.png" />
+  <img src="assets/figures/CTLA.png" />
 </p>
 
   5. **Multi-Scale Change Embedding & Dual-Head MLP Decoder**: A multi-scale fusion mechanism that integrates bi-temporal content features with explicit difference representations, followed by unified decoding into dual heads: a binary change detection head and a morphological boundary regularization head.
