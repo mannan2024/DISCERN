@@ -59,7 +59,6 @@ Bi-temporal remote sensing change detection (CD) aims to identify surface altera
   <img src="assets/figures/contribution.png" />
 </p>
 
----
 
 
 ### Pipeline Breakdown
