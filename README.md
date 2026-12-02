@@ -46,8 +46,14 @@ Bi-temporal remote sensing change detection (CD) aims to identify surface altera
 
    
 3. **Cross-Temporal Local Alignment (CTLA)**: A lightweight spatial alignment module operating on high-level semantic representations that predicts continuous 2D displacement fields to compensate for residual sub-pixel co-registration errors.
-4. **Multi-Scale Change Embedding & Dual-Head MLP Decoder**: A multi-scale fusion mechanism that integrates bi-temporal content features with explicit difference representations, followed by unified decoding into dual heads: a binary change detection head and a morphological boundary regularization head.
-5. **Principled Multi-Task Optimization**: Simultaneous training across segmentation (Dice + Focal), boundary binary cross-entropy, photometric invariance, code reconstruction, statistical decorrelation, and flow smoothness.
+
+
+<p align="center">
+  <img src=" assets/figures/CTLA.svgg" />
+</p>
+
+  5. **Multi-Scale Change Embedding & Dual-Head MLP Decoder**: A multi-scale fusion mechanism that integrates bi-temporal content features with explicit difference representations, followed by unified decoding into dual heads: a binary change detection head and a morphological boundary regularization head.
+6. **Principled Multi-Task Optimization**: Simultaneous training across segmentation (Dice + Focal), boundary binary cross-entropy, photometric invariance, code reconstruction, statistical decorrelation, and flow smoothness.
 
 <p align="center">
   <img src="assets/figures/contribution.png" />
