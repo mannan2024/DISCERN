@@ -31,7 +31,7 @@ Bi-temporal remote sensing change detection (CD) aims to identify surface altera
 **DISCERN** (*Disentangled Siamese Cross-Scale Representation Network*) introduces an end-to-end framework that explicitly disentangles semantic land-cover features from temporal nuisance variations across multi-scale hierarchical representations. Coupled with learned cross-temporal local alignment and boundary-regularized multi-scale decoding, DISCERN delivers robust, high-fidelity change maps on complex remote sensing benchmarks.
 
 <p align="center">
-  <img src="assets/figures/workflow.png" />
+  <img src="assets/figures/DISCERN Workflow.svg" />
 </p>
 
 ---
@@ -49,7 +49,7 @@ Bi-temporal remote sensing change detection (CD) aims to identify surface altera
 
 
 <p align="center">
-  <img src=" assets/figures/CTLA.svgg" />
+  <img src=" assets/figures/CTLA.png" />
 </p>
 
   5. **Multi-Scale Change Embedding & Dual-Head MLP Decoder**: A multi-scale fusion mechanism that integrates bi-temporal content features with explicit difference representations, followed by unified decoding into dual heads: a binary change detection head and a morphological boundary regularization head.
